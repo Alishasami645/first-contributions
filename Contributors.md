@@ -1,6 +1,9 @@
 # Contributors
 - [kaboombastic](https://github.com/kaboombastic) I must not fear, fear is the mind killer. 
+- [Apurv-01](https://github.com/Apurv-01)
+- [Riddhi Shah] (https://github.com/riidefined)
 - [Saroj Kushwaha](https://github.com/SrjKshwh) 
+- [Aniket Ghorpade] (https://github.com/Aniketghorpade7)
 - [likithaa ponnuru](https://github.com/likithaa01)
 - [Ankit Kumar](https://github.com/erankitkr011) 
 - [Baljit Panda](https://github.com/velixcode)
@@ -81,6 +84,7 @@
 - [Harvin Zapata](https://github.com/HarvinZapata)
 - [Jamale SLEIMAN]
 - [Charu Singhania](https://github.com/Aruniaaa/Aruniaaa)
+- [Ishika Jindal]
 - [Michael Pugh](https://github.com/icefire1191)
 - [Rishabh Bansal](https://github.com/RishabhBansal22/)
 - [Nisarg Gandhi](https://github.com/Nisarg0007)
@@ -2296,6 +2300,7 @@ Nagesh Gujarathi
 - [Olim Fathulloev](https://github.com/alim7007)
 - [Param Trimbake](https://github.com/param3026)
 [Silver592](https://github.com/silver592)
+- [Rudra Chauhan]
 - [Chang Zee](https://github.com/kryptik03)
 - [Krupa Patel](https://github.com/krupapatel7193)
 - [Harshit Baliyan](https://github.com/Harsh7817)
@@ -2313,3 +2318,5 @@ Nagesh Gujarathi
 - [Thirugnanasasti](https://github.com/Thirugnanasasti)
 - [Shradha](https://github.com/setusher)
 - [Khan Kaif](https://github.com/kaifkhan-coder)
+- [Ayushi18457](https://github.com/Ayushi18457)
+- [Jafir Anjum](https://github.com/programmer-jafir)
